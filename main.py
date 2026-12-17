@@ -1,14 +1,18 @@
-"""Midnight Pantry Rescue Recipe Cards entry (v1 draft).
+"""Midnight Pantry Rescue Recipe Cards entry.
 
-Peanut butter honey toast sketch; replaced by a fuller card in v2.
+Final card: peanut-sesame noodles from pantry staples, exact ratios,
+three steps and a sauce-texture pro tip, inside the 600-950 window.
 """
 
 import os
 
-TEXT = """Midnight Peanut Butter Toast
-Ingredients: 1 slice stale bread, 25 g peanut butter, 12 g honey, a pinch of flaky salt.
-Steps: toast the bread dark, spread peanut butter while hot, drizzle honey, finish with salt.
-Pro tip: eat over a napkin to keep crumbs out of bed."""
+TEXT = """Midnight pantry card: Peanut-sesame noodles (2 servings)
+Ingredients: 200 g dried noodles; 45 g peanut butter; 25 g soy sauce; 15 g rice vinegar; 12 g honey; 8 g toasted sesame oil; 5 g finely grated garlic; 10 g chili crisp (optional); 75-105 g hot noodle water; 15 g sliced scallions; 5 g sesame seeds.
+Method:
+1. Boil noodles until just tender. Reserve 120 g cooking water, then drain.
+2. Whisk peanut butter, soy sauce, vinegar, honey, sesame oil, garlic, chili crisp and 75 g hot water until smooth; add more water a spoonful at a time until the sauce ribbons off a spoon.
+3. Toss noodles through the sauce, top with scallions and sesame seeds, serve warm.
+Pro tip: hot, not boiling, noodle water makes the sauce silky; if it thickens while you eat, loosen with a splash of the reserved water."""
 
 LIMIT = 1000
 
